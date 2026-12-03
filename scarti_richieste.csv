@@ -1,0 +1,14 @@
+id_richiesta,id_cliente,id_fornitore,id_operatore,data_ora,importo,tempo_erogazione_min,stato,motivo_scarto
+R00205,C9002,F0158,O0329,2026-03-30 07:29:00,40.87,196.0,Completata,cliente inesistente
+R00168,C0001,F0285,O0047,2026-03-12 16:54:00,,55.0,Completata,importo mancante
+R00376,C9003,F0044,O0320,2026-05-13 19:21:00,80.78,105.0,Completata,cliente inesistente
+R00115,C0050,F0262,O0306,2026-02-21 09:56:00,53.38,-15.0,Completata,tempo di erogazione non valido
+R00441,C9001,F0044,O0275,2026-05-27 17:59:00,110.62,80.0,Completata,cliente inesistente
+R00317,C0116,F0220,O0071,2026-04-30 20:17:00,,135.0,Completata,importo mancante
+R00191,C0166,F0071,O0021,2026-03-25 12:49:00,,97.0,Completata,importo mancante
+R00349,C0242,F0062,O0298,2026-05-07 12:36:00,,77.0,Completata,importo mancante
+R00286,C0127,F0240,O0181,2026-04-22 21:45:00,,141.0,Completata,importo mancante
+R00029,C0049,F0073,O0259,2026-01-20 10:27:00,185.38,-40.0,Completata,tempo di erogazione non valido
+R00241,C0099,F0244,O0330,2026-04-09 13:12:00,,168.0,Completata,importo mancante
+R00580,C0409,F0255,O0249,2026-06-30 23:10:00,72.19,0.0,Completata,tempo di erogazione non valido
+R00192,C0144,F0256,O0141,2026-03-25 17:05:00,22.2,0.0,Completata,tempo di erogazione non valido

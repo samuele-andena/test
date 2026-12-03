@@ -1,0 +1,26 @@
+{
+  "clienti_righe_lette": 480,
+  "fornitori_righe_lette": 300,
+  "operatori_righe_lette": 340,
+  "richieste_righe_lette": 594,
+  "clienti_zone_normalizzate": 28,
+  "clienti_date_formato_italiano": 24,
+  "clienti_scartati": 0,
+  "fornitori_categorie_normalizzate": 15,
+  "fornitori_scartati": 0,
+  "operatori_scartati": 0,
+  "richieste_duplicati_rimossi": 14,
+  "richieste_date_formato_italiano": 29,
+  "richieste_importi_con_virgola": 29,
+  "richieste_scartate": 13,
+  "richieste_scartate_per_motivo": {
+    "importo mancante": 6,
+    "tempo di erogazione non valido": 4,
+    "cliente inesistente": 3
+  },
+  "db_dim_cliente_righe": 480,
+  "db_dim_fornitore_righe": 300,
+  "db_dim_operatore_righe": 340,
+  "db_dim_tempo_righe": 4344,
+  "db_fact_richieste_righe": 567
+}
