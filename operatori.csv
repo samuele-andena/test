@@ -1,0 +1,341 @@
+id_operatore,zona,tipo_attivita
+O0001,Nord,Tecnico IT
+O0002,Centro,Tecnico riparatore
+O0003,Ovest,Tecnico riparatore
+O0004,Nord,Addetto pulizie
+O0005,Nord,Corriere
+O0006,Nord,Tecnico IT
+O0007,Centro,Addetto pulizie
+O0008,Est,Tecnico riparatore
+O0009,Nord,Addetto trasporti
+O0010,Centro,Addetto pulizie
+O0011,Ovest,Addetto pulizie
+O0012,Est,Corriere
+O0013,Est,Tecnico riparatore
+O0014,Ovest,Addetto pulizie
+O0015,Ovest,Tecnico riparatore
+O0016,Nord,Addetto pulizie
+O0017,Sud,Corriere
+O0018,Sud,Corriere
+O0019,Nord,Corriere
+O0020,Centro,Addetto pulizie
+O0021,Centro,Tecnico IT
+O0022,Est,Addetto pulizie
+O0023,Est,Tecnico IT
+O0024,Est,Tecnico riparatore
+O0025,Nord,Tecnico IT
+O0026,Centro,Addetto pulizie
+O0027,Nord,Addetto pulizie
+O0028,Sud,Tecnico riparatore
+O0029,Ovest,Addetto pulizie
+O0030,Ovest,Addetto pulizie
+O0031,Ovest,Corriere
+O0032,Ovest,Tecnico IT
+O0033,Ovest,Addetto pulizie
+O0034,Sud,Addetto trasporti
+O0035,Centro,Tecnico IT
+O0036,Centro,Addetto trasporti
+O0037,Nord,Corriere
+O0038,Centro,Corriere
+O0039,Centro,Corriere
+O0040,Ovest,Corriere
+O0041,Centro,Addetto trasporti
+O0042,Ovest,Addetto pulizie
+O0043,Est,Tecnico riparatore
+O0044,Est,Addetto pulizie
+O0045,Est,Addetto trasporti
+O0046,Nord,Tecnico riparatore
+O0047,Est,Corriere
+O0048,Centro,Tecnico IT
+O0049,Ovest,Addetto trasporti
+O0050,Nord,Addetto pulizie
+O0051,Centro,Tecnico IT
+O0052,Est,Addetto trasporti
+O0053,Est,Addetto pulizie
+O0054,Nord,Corriere
+O0055,Sud,Tecnico riparatore
+O0056,Centro,Corriere
+O0057,Est,Tecnico riparatore
+O0058,Nord,Addetto pulizie
+O0059,Nord,Addetto pulizie
+O0060,Centro,Addetto pulizie
+O0061,Nord,Addetto pulizie
+O0062,Nord,Corriere
+O0063,Nord,Tecnico riparatore
+O0064,Centro,Addetto pulizie
+O0065,Centro,Corriere
+O0066,Sud,Corriere
+O0067,Centro,Corriere
+O0068,Est,Addetto trasporti
+O0069,Ovest,Tecnico riparatore
+O0070,Nord,Tecnico IT
+O0071,Ovest,Addetto pulizie
+O0072,Centro,Corriere
+O0073,Centro,Addetto trasporti
+O0074,Est,Tecnico IT
+O0075,Est,Corriere
+O0076,Ovest,Corriere
+O0077,Centro,Tecnico riparatore
+O0078,Est,Corriere
+O0079,Nord,Tecnico IT
+O0080,Nord,Addetto trasporti
+O0081,Centro,Tecnico riparatore
+O0082,Ovest,Addetto pulizie
+O0083,Centro,Corriere
+O0084,Ovest,Addetto pulizie
+O0085,Sud,Addetto pulizie
+O0086,Est,Tecnico riparatore
+O0087,Est,Corriere
+O0088,Ovest,Addetto pulizie
+O0089,Centro,Addetto pulizie
+O0090,Centro,Addetto pulizie
+O0091,Sud,Addetto trasporti
+O0092,Nord,Corriere
+O0093,Centro,Addetto pulizie
+O0094,Centro,Addetto pulizie
+O0095,Nord,Corriere
+O0096,Centro,Addetto pulizie
+O0097,Centro,Corriere
+O0098,Ovest,Tecnico riparatore
+O0099,Nord,Addetto trasporti
+O0100,Ovest,Addetto pulizie
+O0101,Ovest,Corriere
+O0102,Centro,Addetto pulizie
+O0103,Est,Addetto trasporti
+O0104,Sud,Addetto trasporti
+O0105,Est,Corriere
+O0106,Centro,Tecnico riparatore
+O0107,Centro,Addetto pulizie
+O0108,Centro,Tecnico IT
+O0109,Sud,Corriere
+O0110,Ovest,Addetto pulizie
+O0111,Est,Tecnico riparatore
+O0112,Est,Tecnico riparatore
+O0113,Ovest,Tecnico IT
+O0114,Est,Corriere
+O0115,Centro,Corriere
+O0116,Ovest,Corriere
+O0117,Nord,Addetto pulizie
+O0118,Centro,Tecnico riparatore
+O0119,Sud,Addetto pulizie
+O0120,Ovest,Tecnico IT
+O0121,Centro,Tecnico riparatore
+O0122,Sud,Tecnico riparatore
+O0123,Centro,Addetto pulizie
+O0124,Centro,Addetto pulizie
+O0125,Centro,Corriere
+O0126,Est,Addetto pulizie
+O0127,Ovest,Addetto pulizie
+O0128,Centro,Tecnico IT
+O0129,Nord,Tecnico riparatore
+O0130,Centro,Tecnico riparatore
+O0131,Centro,Tecnico riparatore
+O0132,Sud,Tecnico IT
+O0133,Est,Tecnico riparatore
+O0134,Est,Corriere
+O0135,Nord,Addetto trasporti
+O0136,Sud,Corriere
+O0137,Centro,Tecnico riparatore
+O0138,Centro,Corriere
+O0139,Ovest,Tecnico riparatore
+O0140,Est,Tecnico riparatore
+O0141,Ovest,Corriere
+O0142,Ovest,Tecnico riparatore
+O0143,Est,Addetto pulizie
+O0144,Ovest,Tecnico riparatore
+O0145,Nord,Addetto pulizie
+O0146,Centro,Tecnico riparatore
+O0147,Centro,Corriere
+O0148,Centro,Addetto trasporti
+O0149,Centro,Addetto pulizie
+O0150,Nord,Corriere
+O0151,Est,Tecnico riparatore
+O0152,Est,Addetto pulizie
+O0153,Sud,Addetto pulizie
+O0154,Centro,Addetto pulizie
+O0155,Est,Addetto pulizie
+O0156,Nord,Addetto pulizie
+O0157,Centro,Tecnico riparatore
+O0158,Nord,Corriere
+O0159,Nord,Addetto pulizie
+O0160,Nord,Addetto pulizie
+O0161,Est,Addetto pulizie
+O0162,Est,Corriere
+O0163,Est,Tecnico riparatore
+O0164,Centro,Corriere
+O0165,Est,Addetto pulizie
+O0166,Est,Addetto pulizie
+O0167,Centro,Addetto trasporti
+O0168,Est,Addetto pulizie
+O0169,Sud,Addetto pulizie
+O0170,Nord,Addetto pulizie
+O0171,Centro,Addetto trasporti
+O0172,Sud,Corriere
+O0173,Centro,Corriere
+O0174,Centro,Addetto trasporti
+O0175,Centro,Addetto pulizie
+O0176,Ovest,Addetto trasporti
+O0177,Nord,Addetto pulizie
+O0178,Nord,Corriere
+O0179,Nord,Tecnico riparatore
+O0180,Ovest,Tecnico riparatore
+O0181,Sud,Addetto trasporti
+O0182,Ovest,Addetto pulizie
+O0183,Nord,Addetto trasporti
+O0184,Centro,Tecnico riparatore
+O0185,Sud,Corriere
+O0186,Nord,Addetto trasporti
+O0187,Est,Addetto pulizie
+O0188,Ovest,Addetto trasporti
+O0189,Sud,Corriere
+O0190,Ovest,Corriere
+O0191,Sud,Addetto pulizie
+O0192,Nord,Corriere
+O0193,Sud,Corriere
+O0194,Centro,Tecnico riparatore
+O0195,Est,Addetto pulizie
+O0196,Centro,Addetto pulizie
+O0197,Nord,Tecnico IT
+O0198,Sud,Addetto pulizie
+O0199,Centro,Corriere
+O0200,Centro,Addetto trasporti
+O0201,Est,Addetto pulizie
+O0202,Centro,Addetto pulizie
+O0203,Sud,Corriere
+O0204,Nord,Addetto pulizie
+O0205,Centro,Corriere
+O0206,Centro,Corriere
+O0207,Est,Corriere
+O0208,Ovest,Tecnico riparatore
+O0209,Centro,Corriere
+O0210,Ovest,Corriere
+O0211,Sud,Addetto pulizie
+O0212,Est,Corriere
+O0213,Est,Addetto trasporti
+O0214,Est,Corriere
+O0215,Est,Tecnico riparatore
+O0216,Sud,Tecnico riparatore
+O0217,Sud,Addetto pulizie
+O0218,Nord,Addetto pulizie
+O0219,Centro,Addetto pulizie
+O0220,Est,Addetto trasporti
+O0221,Centro,Addetto pulizie
+O0222,Nord,Tecnico IT
+O0223,Centro,Addetto pulizie
+O0224,Centro,Addetto pulizie
+O0225,Sud,Tecnico riparatore
+O0226,Sud,Tecnico riparatore
+O0227,Nord,Tecnico IT
+O0228,Centro,Addetto trasporti
+O0229,Nord,Addetto trasporti
+O0230,Nord,Addetto pulizie
+O0231,Est,Tecnico IT
+O0232,Sud,Addetto pulizie
+O0233,Sud,Addetto trasporti
+O0234,Sud,Tecnico riparatore
+O0235,Ovest,Tecnico riparatore
+O0236,Est,Addetto pulizie
+O0237,Sud,Addetto pulizie
+O0238,Sud,Addetto pulizie
+O0239,Centro,Addetto trasporti
+O0240,Ovest,Tecnico IT
+O0241,Nord,Addetto trasporti
+O0242,Centro,Addetto pulizie
+O0243,Ovest,Corriere
+O0244,Est,Addetto pulizie
+O0245,Centro,Corriere
+O0246,Centro,Tecnico riparatore
+O0247,Centro,Addetto pulizie
+O0248,Sud,Corriere
+O0249,Centro,Addetto pulizie
+O0250,Ovest,Tecnico riparatore
+O0251,Ovest,Corriere
+O0252,Sud,Addetto pulizie
+O0253,Sud,Addetto trasporti
+O0254,Nord,Tecnico riparatore
+O0255,Centro,Tecnico IT
+O0256,Est,Corriere
+O0257,Centro,Corriere
+O0258,Centro,Corriere
+O0259,Nord,Addetto trasporti
+O0260,Centro,Corriere
+O0261,Nord,Addetto pulizie
+O0262,Est,Addetto pulizie
+O0263,Est,Corriere
+O0264,Sud,Addetto pulizie
+O0265,Ovest,Addetto pulizie
+O0266,Nord,Addetto pulizie
+O0267,Ovest,Corriere
+O0268,Sud,Addetto pulizie
+O0269,Centro,Corriere
+O0270,Ovest,Tecnico IT
+O0271,Nord,Tecnico IT
+O0272,Centro,Tecnico riparatore
+O0273,Centro,Corriere
+O0274,Nord,Corriere
+O0275,Nord,Tecnico riparatore
+O0276,Sud,Corriere
+O0277,Ovest,Addetto pulizie
+O0278,Nord,Addetto trasporti
+O0279,Sud,Addetto pulizie
+O0280,Nord,Tecnico IT
+O0281,Ovest,Corriere
+O0282,Centro,Addetto pulizie
+O0283,Centro,Corriere
+O0284,Sud,Addetto pulizie
+O0285,Est,Tecnico IT
+O0286,Est,Corriere
+O0287,Sud,Addetto pulizie
+O0288,Est,Addetto pulizie
+O0289,Nord,Corriere
+O0290,Centro,Addetto pulizie
+O0291,Centro,Addetto trasporti
+O0292,Centro,Tecnico IT
+O0293,Nord,Corriere
+O0294,Sud,Addetto pulizie
+O0295,Nord,Corriere
+O0296,Sud,Addetto trasporti
+O0297,Sud,Addetto pulizie
+O0298,Est,Tecnico riparatore
+O0299,Est,Addetto pulizie
+O0300,Nord,Tecnico riparatore
+O0301,Nord,Corriere
+O0302,Sud,Tecnico riparatore
+O0303,Sud,Corriere
+O0304,Nord,Tecnico riparatore
+O0305,Nord,Addetto pulizie
+O0306,Est,Addetto pulizie
+O0307,Est,Tecnico IT
+O0308,Centro,Corriere
+O0309,Nord,Tecnico riparatore
+O0310,Ovest,Tecnico IT
+O0311,Centro,Addetto pulizie
+O0312,Ovest,Addetto pulizie
+O0313,Centro,Addetto pulizie
+O0314,Sud,Addetto trasporti
+O0315,Nord,Corriere
+O0316,Centro,Corriere
+O0317,Ovest,Addetto pulizie
+O0318,Nord,Addetto pulizie
+O0319,Ovest,Corriere
+O0320,Nord,Tecnico riparatore
+O0321,Ovest,Addetto trasporti
+O0322,Ovest,Tecnico IT
+O0323,Sud,Tecnico riparatore
+O0324,Centro,Corriere
+O0325,Est,Addetto trasporti
+O0326,Sud,Tecnico riparatore
+O0327,Ovest,Corriere
+O0328,Nord,Addetto trasporti
+O0329,Nord,Addetto pulizie
+O0330,Centro,Addetto trasporti
+O0331,Est,Addetto pulizie
+O0332,Ovest,Corriere
+O0333,Centro,Tecnico IT
+O0334,Est,Corriere
+O0335,Ovest,Tecnico riparatore
+O0336,Centro,Corriere
+O0337,Centro,Addetto pulizie
+O0338,Est,Addetto pulizie
+O0339,Est,Addetto pulizie
+O0340,Centro,Corriere

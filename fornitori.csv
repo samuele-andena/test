@@ -1,0 +1,301 @@
+id_fornitore,nome,categoria_servizio,zona
+F0001,Meridiana Trasporti Sud,Traslochi e piccoli trasporti,Sud
+F0002,Ponte Express Est,Commissioni e consegne,Est
+F0003,Meridiana Servizi Tecnici Ovest,Riparazioni,Ovest
+F0004,Libeccio Pulizie Ovest,Pulizie,Ovest
+F0005,Quercia Pulizie Centro,Pulizie,Centro
+F0006,Aliante Servizi Tecnici Sud,Riparazioni,Sud
+F0007,Onda Trasporti Centro,Traslochi e piccoli trasporti,Centro
+F0008,Ponte Express Ovest,Commissioni e consegne,Ovest
+F0009,Stella Pulizie Sud,Pulizie,Sud
+F0010,Lume IT Service Nord,Assistenza informatica,Nord
+F0011,Orione Servizi Tecnici Centro,Riparazioni,Centro
+F0012,Tramonto IT Service Nord,Assistenza informatica,Nord
+F0013,Aliante Pulizie Est,Pulizie,Est
+F0014,Veliero Express Centro,commissioni e consegne ,Centro
+F0015,Cedro Trasporti Centro,Traslochi e piccoli trasporti,Centro
+F0016,Stella Pulizie Ovest,Pulizie,Ovest
+F0017,Stella Express Est,Commissioni e consegne,Est
+F0018,Cedro Trasporti Centro,Traslochi e piccoli trasporti,Centro
+F0019,Onda Pulizie Nord,Pulizie,Nord
+F0020,Aurora Pulizie Ovest,Pulizie,Ovest
+F0021,Atlante Express Est,Commissioni e consegne,Est
+F0022,Aliante Servizi Tecnici Sud,Riparazioni,Sud
+F0023,Zefiro Pulizie Nord,Pulizie,Nord
+F0024,Delta Servizi Tecnici Nord,Riparazioni,Nord
+F0025,Libeccio Express Centro,Commissioni e consegne,Centro
+F0026,Alba Pulizie Est,Pulizie,Est
+F0027,Zefiro Servizi Tecnici Centro,Riparazioni,Centro
+F0028,Aurora IT Service Centro,Assistenza informatica,Centro
+F0029,Lume Express Est,Commissioni e consegne,Est
+F0030,Quercia IT Service Ovest,Assistenza informatica,Ovest
+F0031,Veliero Servizi Tecnici Est,Riparazioni,Est
+F0032,Zefiro Trasporti Nord,Traslochi e piccoli trasporti,Nord
+F0033,Vega Express Sud,Commissioni e consegne,Sud
+F0034,Alba Pulizie Nord,Pulizie,Nord
+F0035,Vega Trasporti Nord,Traslochi e piccoli trasporti,Nord
+F0036,Quercia Servizi Tecnici Sud,Riparazioni,Sud
+F0037,Nova Pulizie Nord,Pulizie,Nord
+F0038,Faro Pulizie Sud,Pulizie,Sud
+F0039,Veliero Express Ovest,Commissioni e consegne,Ovest
+F0040,Prisma Pulizie Ovest,Pulizie,Ovest
+F0041,Lume Pulizie Centro,Pulizie,Centro
+F0042,Girasole Pulizie Nord,Pulizie,Nord
+F0043,Prisma Servizi Tecnici Centro,Riparazioni,Centro
+F0044,Meridiana Servizi Tecnici Nord,Riparazioni,Nord
+F0045,Veliero Express Nord,Commissioni e consegne,Nord
+F0046,Stella Pulizie Centro,Pulizie,Centro
+F0047,Aliante Pulizie Est,Pulizie,Est
+F0048,Atlante Express Sud,Commissioni e consegne,Sud
+F0049,Libeccio Servizi Tecnici Ovest,Riparazioni,Ovest
+F0050,Girasole Express Centro,Commissioni e consegne,Centro
+F0051,Cometa Pulizie Centro,PULIZIE,Centro
+F0052,Nova Pulizie Nord,Pulizie,Nord
+F0053,Onda Pulizie Centro,Pulizie,Centro
+F0054,Faro Servizi Tecnici Centro,Riparazioni,Centro
+F0055,Cedro Servizi Tecnici Ovest,Riparazioni,Ovest
+F0056,Cedro IT Service Centro,Assistenza informatica,Centro
+F0057,Borgo Servizi Tecnici Centro,RIPARAZIONI,Centro
+F0058,Cedro Express Sud,Commissioni e consegne,Sud
+F0059,Faro Express Sud,Commissioni e consegne,Sud
+F0060,Faro Pulizie Sud,Pulizie,Sud
+F0061,Aliante Servizi Tecnici Nord,Riparazioni,Nord
+F0062,Meridiana Servizi Tecnici Est,Riparazioni,Est
+F0063,Ponte Servizi Tecnici Centro,Riparazioni,Centro
+F0064,Quercia Pulizie Nord,Pulizie,Nord
+F0065,Tramonto IT Service Est,Assistenza informatica,Est
+F0066,Libeccio Trasporti Ovest,Traslochi e piccoli trasporti,Ovest
+F0067,Cometa Pulizie Nord,Pulizie,Nord
+F0068,Aurora Express Sud,Commissioni e consegne,Sud
+F0069,Nova IT Service Centro,Assistenza informatica,Centro
+F0070,Stella Pulizie Centro,Pulizie,Centro
+F0071,Quercia IT Service Centro,Assistenza informatica,Centro
+F0072,Lume Express Est,Commissioni e consegne,Est
+F0073,Aliante Trasporti Nord,Traslochi e piccoli trasporti,Nord
+F0074,Vega Trasporti Est,Traslochi e piccoli trasporti,Est
+F0075,Prisma Pulizie Centro,Pulizie,Centro
+F0076,Meridiana Servizi Tecnici Ovest,Riparazioni,Ovest
+F0077,Delta Express Ovest,Commissioni e consegne,Ovest
+F0078,Zefiro Pulizie Centro,Pulizie,Centro
+F0079,Atlante Servizi Tecnici Centro,Riparazioni,Centro
+F0080,Girasole Trasporti Centro,Traslochi e piccoli trasporti,Centro
+F0081,Cedro Pulizie Ovest,Pulizie,Ovest
+F0082,Aliante Servizi Tecnici Centro,Riparazioni,Centro
+F0083,Ponte IT Service Sud,Assistenza informatica,Sud
+F0084,Cometa Servizi Tecnici Nord,Riparazioni,Nord
+F0085,Atlante Servizi Tecnici Est,Riparazioni,Est
+F0086,Prisma Trasporti Sud,Traslochi e piccoli trasporti,Sud
+F0087,Nova Servizi Tecnici Sud,Riparazioni,Sud
+F0088,Orione Pulizie Ovest,Pulizie,Ovest
+F0089,Stella Pulizie Centro,Pulizie,Centro
+F0090,Cometa Trasporti Ovest,Traslochi e piccoli trasporti,Ovest
+F0091,Atlante Pulizie Centro,Pulizie,Centro
+F0092,Alba Servizi Tecnici Nord,Riparazioni,Nord
+F0093,Onda Pulizie Ovest,Pulizie,Ovest
+F0094,Veliero Servizi Tecnici Est,Riparazioni,Est
+F0095,Ponte Trasporti Est,Traslochi e piccoli trasporti,Est
+F0096,Aliante Servizi Tecnici Centro,Riparazioni,Centro
+F0097,Girasole Trasporti Nord,Traslochi e piccoli trasporti,Nord
+F0098,Girasole Pulizie Nord,Pulizie,Nord
+F0099,Zefiro Servizi Tecnici Sud,Riparazioni,Sud
+F0100,Veliero IT Service Nord,Assistenza informatica,Nord
+F0101,Girasole Servizi Tecnici Nord,Riparazioni,Nord
+F0102,Cedro Pulizie Nord,pulizie ,Nord
+F0103,Zefiro IT Service Centro,Assistenza informatica,Centro
+F0104,Vega Servizi Tecnici Nord,RIPARAZIONI,Nord
+F0105,Borgo Express Centro,Commissioni e consegne,Centro
+F0106,Cedro Trasporti Ovest,Traslochi e piccoli trasporti,Ovest
+F0107,Girasole Pulizie Sud,Pulizie,Sud
+F0108,Borgo Servizi Tecnici Centro,Riparazioni,Centro
+F0109,Stella Pulizie Est,Pulizie,Est
+F0110,Faro Servizi Tecnici Ovest,Riparazioni,Ovest
+F0111,Tramonto Pulizie Centro,Pulizie,Centro
+F0112,Borgo Express Centro,Commissioni e consegne,Centro
+F0113,Zefiro Pulizie Centro,Pulizie,Centro
+F0114,Zefiro Express Centro,commissioni e consegne ,Centro
+F0115,Delta Pulizie Est,Pulizie,Est
+F0116,Atlante Servizi Tecnici Ovest,Riparazioni,Ovest
+F0117,Meridiana Servizi Tecnici Centro,Riparazioni,Centro
+F0118,Orione Express Est,Commissioni e consegne,Est
+F0119,Mistral Servizi Tecnici Centro,Riparazioni,Centro
+F0120,Nova Servizi Tecnici Sud,Riparazioni,Sud
+F0121,Borgo IT Service Est,Assistenza informatica,Est
+F0122,Cometa Express Nord,Commissioni e consegne,Nord
+F0123,Aliante Pulizie Centro,Pulizie,Centro
+F0124,Girasole Trasporti Sud,TRASLOCHI E PICCOLI TRASPORTI,Sud
+F0125,Ponte Servizi Tecnici Ovest,Riparazioni,Ovest
+F0126,Lume Pulizie Centro,Pulizie,Centro
+F0127,Tramonto Servizi Tecnici Centro,Riparazioni,Centro
+F0128,Ponte Pulizie Centro,Pulizie,Centro
+F0129,Alba Pulizie Sud,Pulizie,Sud
+F0130,Faro Express Sud,Commissioni e consegne,Sud
+F0131,Orione Pulizie Est,Pulizie,Est
+F0132,Quercia IT Service Est,Assistenza informatica,Est
+F0133,Lume Trasporti Ovest,Traslochi e piccoli trasporti,Ovest
+F0134,Vega Express Est,Commissioni e consegne,Est
+F0135,Orione Express Centro,Commissioni e consegne,Centro
+F0136,Aliante Express Sud,Commissioni e consegne,Sud
+F0137,Onda Trasporti Nord,Traslochi e piccoli trasporti,Nord
+F0138,Alba Servizi Tecnici Nord,Riparazioni,Nord
+F0139,Tramonto Pulizie Ovest,PULIZIE,Ovest
+F0140,Tramonto Servizi Tecnici Est,Riparazioni,Est
+F0141,Aliante Express Ovest,Commissioni e consegne,Ovest
+F0142,Libeccio Pulizie Nord,Pulizie,Nord
+F0143,Mistral Express Sud,Commissioni e consegne,Sud
+F0144,Borgo Pulizie Sud,Pulizie,Sud
+F0145,Atlante Trasporti Centro,Traslochi e piccoli trasporti,Centro
+F0146,Veliero Pulizie Centro,Pulizie,Centro
+F0147,Orione Pulizie Sud,Pulizie,Sud
+F0148,Atlante Pulizie Centro,Pulizie,Centro
+F0149,Aliante Pulizie Ovest,Pulizie,Ovest
+F0150,Girasole Pulizie Centro,Pulizie,Centro
+F0151,Zefiro Pulizie Centro,Pulizie,Centro
+F0152,Libeccio Pulizie Est,Pulizie,Est
+F0153,Cedro Pulizie Centro,Pulizie,Centro
+F0154,Prisma Servizi Tecnici Ovest,RIPARAZIONI,Ovest
+F0155,Aurora Servizi Tecnici Est,Riparazioni,Est
+F0156,Meridiana Servizi Tecnici Centro,Riparazioni,Centro
+F0157,Alba Servizi Tecnici Est,Riparazioni,Est
+F0158,Veliero Pulizie Sud,Pulizie,Sud
+F0159,Delta Pulizie Est,Pulizie,Est
+F0160,Mistral Pulizie Est,Pulizie,Est
+F0161,Alba Express Est,Commissioni e consegne,Est
+F0162,Faro Trasporti Sud,Traslochi e piccoli trasporti,Sud
+F0163,Vega Trasporti Nord,Traslochi e piccoli trasporti,Nord
+F0164,Aliante Servizi Tecnici Est,Riparazioni,Est
+F0165,Onda Express Ovest,Commissioni e consegne,Ovest
+F0166,Libeccio Servizi Tecnici Sud,Riparazioni,Sud
+F0167,Delta IT Service Est,Assistenza informatica,Est
+F0168,Quercia IT Service Nord,Assistenza informatica,Nord
+F0169,Girasole IT Service Est,Assistenza informatica,Est
+F0170,Cedro Trasporti Ovest,Traslochi e piccoli trasporti,Ovest
+F0171,Vega Servizi Tecnici Centro,Riparazioni,Centro
+F0172,Onda IT Service Centro,Assistenza informatica,Centro
+F0173,Faro IT Service Sud,Assistenza informatica,Sud
+F0174,Borgo Servizi Tecnici Sud,Riparazioni,Sud
+F0175,Ponte Trasporti Sud,Traslochi e piccoli trasporti,Sud
+F0176,Nova Pulizie Centro,Pulizie,Centro
+F0177,Prisma Trasporti Nord,Traslochi e piccoli trasporti,Nord
+F0178,Vega IT Service Sud,Assistenza informatica,Sud
+F0179,Atlante Pulizie Sud,Pulizie,Sud
+F0180,Veliero Express Sud,Commissioni e consegne,Sud
+F0181,Tramonto Pulizie Est,Pulizie,Est
+F0182,Onda IT Service Sud,Assistenza informatica,Sud
+F0183,Girasole IT Service Est,Assistenza informatica,Est
+F0184,Onda Express Sud,Commissioni e consegne,Sud
+F0185,Borgo IT Service Sud,Assistenza informatica,Sud
+F0186,Orione Pulizie Sud,Pulizie,Sud
+F0187,Alba Pulizie Centro,Pulizie,Centro
+F0188,Cometa Servizi Tecnici Centro,Riparazioni,Centro
+F0189,Borgo Pulizie Sud,Pulizie,Sud
+F0190,Aliante Servizi Tecnici Ovest,RIPARAZIONI,Ovest
+F0191,Onda Pulizie Est,Pulizie,Est
+F0192,Girasole Servizi Tecnici Centro,Riparazioni,Centro
+F0193,Lume Servizi Tecnici Sud,Riparazioni,Sud
+F0194,Delta Trasporti Centro,Traslochi e piccoli trasporti,Centro
+F0195,Libeccio Pulizie Est,Pulizie,Est
+F0196,Borgo Trasporti Est,Traslochi e piccoli trasporti,Est
+F0197,Onda Servizi Tecnici Sud,Riparazioni,Sud
+F0198,Quercia Servizi Tecnici Sud,Riparazioni,Sud
+F0199,Atlante Servizi Tecnici Nord,Riparazioni,Nord
+F0200,Lume Servizi Tecnici Nord,Riparazioni,Nord
+F0201,Borgo Pulizie Ovest,Pulizie,Ovest
+F0202,Quercia Servizi Tecnici Est,Riparazioni,Est
+F0203,Atlante Pulizie Sud,Pulizie,Sud
+F0204,Onda Servizi Tecnici Nord,Riparazioni,Nord
+F0205,Cometa Express Centro,Commissioni e consegne,Centro
+F0206,Quercia Servizi Tecnici Centro,Riparazioni,Centro
+F0207,Atlante IT Service Centro,Assistenza informatica,Centro
+F0208,Borgo Pulizie Nord,Pulizie,Nord
+F0209,Vega Trasporti Ovest,Traslochi e piccoli trasporti,Ovest
+F0210,Cometa IT Service Sud,Assistenza informatica,Sud
+F0211,Stella Trasporti Centro,Traslochi e piccoli trasporti,Centro
+F0212,Quercia IT Service Centro,Assistenza informatica,Centro
+F0213,Prisma Pulizie Nord,Pulizie,Nord
+F0214,Aliante Express Est,Commissioni e consegne,Est
+F0215,Tramonto Pulizie Nord,Pulizie,Nord
+F0216,Libeccio IT Service Est,Assistenza informatica,Est
+F0217,Delta Express Est,Commissioni e consegne,Est
+F0218,Zefiro Pulizie Centro,Pulizie,Centro
+F0219,Meridiana Trasporti Sud,Traslochi e piccoli trasporti,Sud
+F0220,Aliante Pulizie Ovest,Pulizie,Ovest
+F0221,Borgo Express Nord,Commissioni e consegne,Nord
+F0222,Veliero Express Centro,Commissioni e consegne,Centro
+F0223,Orione Pulizie Ovest,Pulizie,Ovest
+F0224,Stella Express Ovest,Commissioni e consegne,Ovest
+F0225,Nova IT Service Sud,Assistenza informatica,Sud
+F0226,Borgo Pulizie Sud,Pulizie,Sud
+F0227,Meridiana Servizi Tecnici Centro,Riparazioni,Centro
+F0228,Atlante Pulizie Est,Pulizie,Est
+F0229,Prisma Express Sud,Commissioni e consegne,Sud
+F0230,Libeccio Pulizie Centro,pulizie ,Centro
+F0231,Onda Trasporti Est,Traslochi e piccoli trasporti,Est
+F0232,Vega Trasporti Ovest,Traslochi e piccoli trasporti,Ovest
+F0233,Libeccio Pulizie Est,Pulizie,Est
+F0234,Meridiana Servizi Tecnici Centro,Riparazioni,Centro
+F0235,Alba Express Centro,Commissioni e consegne,Centro
+F0236,Orione Express Ovest,Commissioni e consegne,Ovest
+F0237,Cometa Servizi Tecnici Ovest,Riparazioni,Ovest
+F0238,Cometa Pulizie Sud,Pulizie,Sud
+F0239,Alba Pulizie Sud,Pulizie,Sud
+F0240,Cedro Trasporti Nord,Traslochi e piccoli trasporti,Nord
+F0241,Onda Servizi Tecnici Nord,Riparazioni,Nord
+F0242,Onda Trasporti Centro,Traslochi e piccoli trasporti,Centro
+F0243,Delta Servizi Tecnici Centro,Riparazioni,Centro
+F0244,Veliero Trasporti Centro,Traslochi e piccoli trasporti,Centro
+F0245,Vega Pulizie Ovest,Pulizie,Ovest
+F0246,Mistral Pulizie Centro,Pulizie,Centro
+F0247,Cometa Trasporti Centro,Traslochi e piccoli trasporti,Centro
+F0248,Veliero Trasporti Sud,Traslochi e piccoli trasporti,Sud
+F0249,Alba Servizi Tecnici Centro,Riparazioni,Centro
+F0250,Alba Servizi Tecnici Centro,Riparazioni,Centro
+F0251,Aliante Servizi Tecnici Sud,Riparazioni,Sud
+F0252,Aliante Servizi Tecnici Nord,Riparazioni,Nord
+F0253,Ponte Pulizie Sud,Pulizie,Sud
+F0254,Aurora Trasporti Ovest,Traslochi e piccoli trasporti,Ovest
+F0255,Cedro Pulizie Centro,Pulizie,Centro
+F0256,Onda Express Ovest,Commissioni e consegne,Ovest
+F0257,Cedro Pulizie Ovest,Pulizie,Ovest
+F0258,Veliero Pulizie Est,Pulizie,Est
+F0259,Veliero Express Sud,Commissioni e consegne,Sud
+F0260,Tramonto Servizi Tecnici Sud,Riparazioni,Sud
+F0261,Meridiana Express Sud,Commissioni e consegne,Sud
+F0262,Ponte Pulizie Est,Pulizie,Est
+F0263,Aurora Trasporti Centro,Traslochi e piccoli trasporti,Centro
+F0264,Onda Express Ovest,Commissioni e consegne,Ovest
+F0265,Libeccio Trasporti Sud,Traslochi e piccoli trasporti,Sud
+F0266,Aliante Pulizie Est,Pulizie,Est
+F0267,Ponte Servizi Tecnici Nord,Riparazioni,Nord
+F0268,Tramonto Servizi Tecnici Centro,Riparazioni,Centro
+F0269,Aurora Express Sud,Commissioni e consegne,Sud
+F0270,Quercia Pulizie Sud,PULIZIE,Sud
+F0271,Cometa Pulizie Nord,Pulizie,Nord
+F0272,Girasole Servizi Tecnici Nord,Riparazioni,Nord
+F0273,Atlante Pulizie Centro,Pulizie,Centro
+F0274,Vega Servizi Tecnici Sud,Riparazioni,Sud
+F0275,Zefiro Pulizie Nord,Pulizie,Nord
+F0276,Alba Pulizie Ovest,Pulizie,Ovest
+F0277,Ponte Express Centro,Commissioni e consegne,Centro
+F0278,Meridiana Servizi Tecnici Nord,Riparazioni,Nord
+F0279,Aliante Servizi Tecnici Nord,Riparazioni,Nord
+F0280,Mistral Express Sud,Commissioni e consegne,Sud
+F0281,Delta IT Service Sud,Assistenza informatica,Sud
+F0282,Orione Servizi Tecnici Sud,Riparazioni,Sud
+F0283,Atlante Express Ovest,Commissioni e consegne,Ovest
+F0284,Orione Trasporti Nord,Traslochi e piccoli trasporti,Nord
+F0285,Aliante Express Est,Commissioni e consegne,Est
+F0286,Stella Trasporti Centro,Traslochi e piccoli trasporti,Centro
+F0287,Aurora IT Service Centro,Assistenza informatica,Centro
+F0288,Veliero Pulizie Nord,Pulizie,Nord
+F0289,Mistral Servizi Tecnici Centro,Riparazioni,Centro
+F0290,Vega Express Sud,Commissioni e consegne,Sud
+F0291,Zefiro Trasporti Est,Traslochi e piccoli trasporti,Est
+F0292,Cometa Servizi Tecnici Est,Riparazioni,Est
+F0293,Ponte Pulizie Sud,Pulizie,Sud
+F0294,Mistral Express Sud,Commissioni e consegne,Sud
+F0295,Faro Pulizie Nord,pulizie ,Nord
+F0296,Aurora Express Centro,Commissioni e consegne,Centro
+F0297,Faro Servizi Tecnici Centro,Riparazioni,Centro
+F0298,Ponte Express Sud,COMMISSIONI E CONSEGNE,Sud
+F0299,Cometa Trasporti Ovest,Traslochi e piccoli trasporti,Ovest
+F0300,Cometa Express Centro,COMMISSIONI E CONSEGNE,Centro
